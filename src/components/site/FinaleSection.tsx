@@ -96,6 +96,7 @@ const FOOTER_COLS = [
       { label: "Build a lesson", href: "#features" },
       { label: "Make a quiz", href: "#features" },
       { label: "Questions", href: "#faq" },
+      { label: "Download brochure", href: "/CourseSmith.pdf" },
     ],
   },
 ];

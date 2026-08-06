@@ -5,6 +5,7 @@ import { Hero } from "@/components/site/Hero";
 import { ProblemSection } from "@/components/site/ProblemSection";
 import { UploadSection } from "@/components/site/UploadSection";
 import { WorkflowSection } from "@/components/site/WorkflowSection";
+import { BrochureSection } from "@/components/site/BrochureSection";
 import { FAQSection } from "@/components/site/FAQSection";
 import { FinaleSection, SiteFooter } from "@/components/site/FinaleSection";
 
@@ -44,6 +45,7 @@ function Index() {
       <ProblemSection />
       <UploadSection />
       <WorkflowSection />
+      <BrochureSection />
       <FAQSection />
       <FinaleSection />
       <SiteFooter />
